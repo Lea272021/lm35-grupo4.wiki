@@ -27,9 +27,7 @@ a un servidor remoto encargado de registrarlos en una base de datos [MySQL](http
 ### 2.1. Nodo Sensor IOT
 #### Sensor de temperatura
 
-La adquisicion de temperatura la realiza el sensor analogico [LM35](https://www.ti.com/lit/ds/symlink/lm35.pdf) que genera un nivel de tension proporcional a la temperatura ambiente con una factor de escala de 10mV/ºC. Este valor de tension digitalizado por el ADC[^1] del nodo [ESP32](https://www.espressif.com/en/products/devkits).  
-
-[^1]: Conversor Analogico Digital. 
+La adquisicion de temperatura la realiza el sensor analogico [LM35](https://www.ti.com/lit/ds/symlink/lm35.pdf) que genera un nivel de tension proporcional a la temperatura ambiente con una factor de escala de 10mV/ºC. Este valor de tension digitalizado por el ADC del nodo [ESP32](https://www.espressif.com/en/products/devkits).   
 
 <img src="https://github.com/Lea272021/lm35-grupo4/blob/master/wiki_images/lm35_curva.bmp" alt="Curva Transferencia Temp/Tension" width="60%" height="60%">  
 
